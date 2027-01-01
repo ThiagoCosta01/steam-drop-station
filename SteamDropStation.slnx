@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="SteamDropStation.Application/SteamDropStation.Application.csproj" />
+  <Project Path="SteamDropStation.Domain/SteamDropStation.Domain.csproj" />
+  <Project Path="SteamDropStation.Infrastructure/SteamDropStation.Infrastructure.csproj" />
+  <Project Path="SteamDropStation.Tests/SteamDropStation.Tests.csproj" />
+  <Project Path="SteamDropStation.WPF/SteamDropStation.WPF.csproj" />
+</Solution>

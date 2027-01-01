@@ -1,0 +1,290 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Development\\01-pessoais\\SteamDropStation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27D3E683-9B2E-111D-2E8C-D5C0AEB519EF}|SteamDropStation.Infrastructure\\SteamDropStation.Infrastructure.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.infrastructure\\steam\\steamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D3E683-9B2E-111D-2E8C-D5C0AEB519EF}|SteamDropStation.Infrastructure\\SteamDropStation.Infrastructure.csproj|solutionrelative:steamdropstation.infrastructure\\steam\\steamservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D3E683-9B2E-111D-2E8C-D5C0AEB519EF}|SteamDropStation.Infrastructure\\SteamDropStation.Infrastructure.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.infrastructure\\steam\\steamappidfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D3E683-9B2E-111D-2E8C-D5C0AEB519EF}|SteamDropStation.Infrastructure\\SteamDropStation.Infrastructure.csproj|solutionrelative:steamdropstation.infrastructure\\steam\\steamappidfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.application\\interfaces\\igameinstallationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|solutionrelative:steamdropstation.application\\interfaces\\igameinstallationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.application\\interfaces\\isavedappidstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|solutionrelative:steamdropstation.application\\interfaces\\isavedappidstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.application\\interfaces\\isteamappidfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|solutionrelative:steamdropstation.application\\interfaces\\isteamappidfileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.application\\interfaces\\isteamgameinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|solutionrelative:steamdropstation.application\\interfaces\\isteamgameinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27D3E683-9B2E-111D-2E8C-D5C0AEB519EF}|SteamDropStation.Infrastructure\\SteamDropStation.Infrastructure.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.infrastructure\\steam\\steamstoregameinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27D3E683-9B2E-111D-2E8C-D5C0AEB519EF}|SteamDropStation.Infrastructure\\SteamDropStation.Infrastructure.csproj|solutionrelative:steamdropstation.infrastructure\\steam\\steamstoregameinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.domain\\entities\\transformicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|solutionrelative:steamdropstation.domain\\entities\\transformicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|solutionrelative:steamdropstation.domain\\entities\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.application\\usecases\\startmanualidleusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B302A77F-1240-F86C-E9FF-4DF077808589}|SteamDropStation.Application\\SteamDropStation.Application.csproj|solutionrelative:steamdropstation.application\\usecases\\startmanualidleusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.domain\\enums\\startgameresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|solutionrelative:steamdropstation.domain\\enums\\startgameresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.domain\\enums\\dropstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|solutionrelative:steamdropstation.domain\\enums\\dropstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.domain\\enums\\dropmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0FB73379-7538-F697-C04A-1F2EB5D0A68F}|SteamDropStation.Domain\\SteamDropStation.Domain.csproj|solutionrelative:steamdropstation.domain\\enums\\dropmode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B49D5BBF-225F-5780-A246-E72A55258AA5}|SteamDropStation.WPF\\SteamDropStation.WPF.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.wpf\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B49D5BBF-225F-5780-A246-E72A55258AA5}|SteamDropStation.WPF\\SteamDropStation.WPF.csproj|solutionrelative:steamdropstation.wpf\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B49D5BBF-225F-5780-A246-E72A55258AA5}|SteamDropStation.WPF\\SteamDropStation.WPF.csproj|c:\\development\\01-pessoais\\steamdropstation\\steamdropstation.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B49D5BBF-225F-5780-A246-E72A55258AA5}|SteamDropStation.WPF\\SteamDropStation.WPF.csproj|solutionrelative:steamdropstation.wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISavedAppIdStore.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\ISavedAppIdStore.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Application\\Interfaces\\ISavedAppIdStore.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\ISavedAppIdStore.cs",
+              "RelativeToolTip": "SteamDropStation.Application\\Interfaces\\ISavedAppIdStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:56:33.437Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ISteamAppIdFileService.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\ISteamAppIdFileService.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Application\\Interfaces\\ISteamAppIdFileService.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\ISteamAppIdFileService.cs",
+              "RelativeToolTip": "SteamDropStation.Application\\Interfaces\\ISteamAppIdFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:50:00.955Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISteamGameInfoService.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\ISteamGameInfoService.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Application\\Interfaces\\ISteamGameInfoService.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\ISteamGameInfoService.cs",
+              "RelativeToolTip": "SteamDropStation.Application\\Interfaces\\ISteamGameInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:56:21.998Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SteamAppIdFileService.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Infrastructure\\Steam\\SteamAppIdFileService.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Infrastructure\\Steam\\SteamAppIdFileService.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Infrastructure\\Steam\\SteamAppIdFileService.cs",
+              "RelativeToolTip": "SteamDropStation.Infrastructure\\Steam\\SteamAppIdFileService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwDIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:51:17.488Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SteamStoreGameInfoService.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Infrastructure\\Steam\\SteamStoreGameInfoService.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Infrastructure\\Steam\\SteamStoreGameInfoService.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Infrastructure\\Steam\\SteamStoreGameInfoService.cs",
+              "RelativeToolTip": "SteamDropStation.Infrastructure\\Steam\\SteamStoreGameInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:51:14.919Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SteamService.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Infrastructure\\Steam\\SteamService.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Infrastructure\\Steam\\SteamService.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Infrastructure\\Steam\\SteamService.cs",
+              "RelativeToolTip": "SteamDropStation.Infrastructure\\Steam\\SteamService.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAmwJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:50:54.662Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGameInstallationService.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\IGameInstallationService.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Application\\Interfaces\\IGameInstallationService.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\Interfaces\\IGameInstallationService.cs",
+              "RelativeToolTip": "SteamDropStation.Application\\Interfaces\\IGameInstallationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:44:59.558Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StartManualIdleUseCase.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\UseCases\\StartManualIdleUseCase.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Application\\UseCases\\StartManualIdleUseCase.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Application\\UseCases\\StartManualIdleUseCase.cs",
+              "RelativeToolTip": "SteamDropStation.Application\\UseCases\\StartManualIdleUseCase.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAD4v0EAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:42:31.15Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StartGameResult.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Enums\\StartGameResult.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Domain\\Enums\\StartGameResult.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Enums\\StartGameResult.cs",
+              "RelativeToolTip": "SteamDropStation.Domain\\Enums\\StartGameResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:42:04.806Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DropStatus.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Enums\\DropStatus.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Domain\\Enums\\DropStatus.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Enums\\DropStatus.cs",
+              "RelativeToolTip": "SteamDropStation.Domain\\Enums\\DropStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:41:58.94Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DropMode.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Enums\\DropMode.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Domain\\Enums\\DropMode.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Enums\\DropMode.cs",
+              "RelativeToolTip": "SteamDropStation.Domain\\Enums\\DropMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:41:54.787Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TransformiceGame.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Entities\\TransformiceGame.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Domain\\Entities\\TransformiceGame.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Entities\\TransformiceGame.cs",
+              "RelativeToolTip": "SteamDropStation.Domain\\Entities\\TransformiceGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:41:15.671Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Entities\\Game.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.Domain\\Entities\\Game.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.Domain\\Entities\\Game.cs",
+              "RelativeToolTip": "SteamDropStation.Domain\\Entities\\Game.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:41:04.017Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.WPF\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.WPF\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.WPF\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "SteamDropStation.WPF\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAuwB8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T01:38:46.835Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.WPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "SteamDropStation.WPF\\App.xaml.cs",
+              "ToolTip": "C:\\Development\\01-pessoais\\SteamDropStation\\SteamDropStation.WPF\\App.xaml.cs",
+              "RelativeToolTip": "SteamDropStation.WPF\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-10T22:13:07.579Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
